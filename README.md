@@ -65,6 +65,6 @@ Decision Tree has the highest potable-class F1-score in this run (0.4668); Rando
 - A prediction from this project cannot certify drinking-water safety. Actual laboratory testing and relevant regulatory standards are essential.
 
 ## Student details 
-- Student name: [P.SREE HASINI REDDY]
-- College: [ICFAI UNIVERSITY]
+- Student name: P.SREE HASINI REDDY
+- College: ICFAI UNIVERSITY
 - Course: Introduction to Machine Learning
