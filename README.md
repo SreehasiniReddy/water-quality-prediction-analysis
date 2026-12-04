@@ -51,7 +51,7 @@ Decision Tree has the highest potable-class F1-score in this run (0.4668); Rando
 │   └── random_forest.pkl
 ├── results/
 │   ├── model_metrics.csv
-│   ├── feature_importance.csv
+│   ├── feature_importance_comparison.csv
 │   └── visualization PNG files
 ├── README.md
 ├── requirements.txt
@@ -67,5 +67,4 @@ Decision Tree has the highest potable-class F1-score in this run (0.4668); Rando
 ## Student details 
 - Student name: [P.SREE HASINI REDDY]
 - College: [ICFAI UNIVERSITY]
-- AICTE Student ID: [STU6a2d7ae26aa271781365474]
 - Course: Introduction to Machine Learning
