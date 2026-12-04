@@ -64,8 +64,8 @@ Decision Tree has the highest potable-class F1-score in this run (0.4668); Rando
 - Feature importance is model-specific and does not establish causation.
 - A prediction from this project cannot certify drinking-water safety. Actual laboratory testing and relevant regulatory standards are essential.
 
-## Student details
-- Student name: [Enter your name]
-- College: [Enter your college]
-- AICTE Student ID: [Enter the ID from your offer letter]
+## Student details 
+- Student name: [P.SREE HASINI REDDY]
+- College: [ICFAI UNIVERSITY]
+- AICTE Student ID: [STU6a2d7ae26aa271781365474]
 - Course: Introduction to Machine Learning
