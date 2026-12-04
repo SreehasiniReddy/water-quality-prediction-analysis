@@ -1,0 +1,7 @@
+GITHUB UPLOAD CHECKLIST
+1. Create a public repository named water-quality-prediction-analysis.
+2. Upload the contents of this folder (not the parent ZIP).
+3. Check that README.md appears on the repository home page.
+4. Open the notebook and verify it is viewable.
+5. Do not upload personal IDs, offer letters, or private information.
+6. Add the repository URL to slide 12 of the VOIS presentation.
